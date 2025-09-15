@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MY NEWS FEED</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: yellowgreen;
+      color: black;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: green;
+      padding: 15px 20px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    header h1 {
+      margin: 0;
+      display: inline-block;
+    }
+    header input[type="search"] {
+      float: right;
+      padding: 6px 10px;
+      font-size: 14px;
+      border: 1px gold;
+      border-radius: 4px;
+      width: 200px;
+    }
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 15px;
+      display: flex;
+      gap: 20px;
+    }
+    .articles {
+      flex: 2;
+    }
+    article {
+      background-color: lightgreen;
+      border-radius: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+    article img {
+      width: 100%px;
+      height: auto;
+      display: block;
+    }
+    article .content {
+      padding: 15px;
+    }
+    article .meta {
+      font-size: 12px;
+      color: black;
+      margin-bottom: 8px;
+    }
+    article h2 {
+      margin: 0 0 10px 0;
+      font-size: 20px;
+    }
+    article p {
+      margin: 0;
+      line-height: 1.1;
+    }
+    aside {
+      flex: 1;
+      background-color: white;
+      border-radius: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+      padding: 15px;
+      height: fit-content;
+    }
+    aside h3 {
+      margin-top: 0;
+      font-size: 18px;
+      border-bottom: 1px blueviolet;
+      padding-bottom: 8px;
+      margin-bottom: 15px;
+    }
+    aside ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+    }
+    aside ul li {
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+    aside input[type="email"] {
+      width: 100%;
+      padding: 8px 10px;
+      margin-bottom: 10px;
+      border: 1px solid white;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    aside button {
+      width: 100%;
+      padding: 10px;
+      background-color: blueviolet;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    aside button:hover {
+      background-color: blue;
+    }
+    footer {
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 14px;
+      color: #777;
+      border-top: 1px solid goldenrod;
+      margin-top: 40px;
+      background-color: yellow;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>NewsFeed</h1>
+    <input type="search" placeholder="Search news..." />
+  </header>
+
+  <main>
+    <section class="articles">
+      <article>
+        <img src="img2/.trashed-1760532066-Screenshot_2025-09-15-20-40-38-28_a23b203fd3aafc6dcb84e438dda678b6.jpg" alt="World leaders at climate summit conference table with flags and microphones" />
+        <div class="content">
+          <div class="meta">Breaking News • 1 hour ago</div>
+          <h2>Motivational quote</h2>
+          <p>The qoutes tell us that even if, may we never lose the drive to pursue the things we love no matter how bumpy the road is.</p>
+        </div>
+      </article>
+
+      <article>
+        <img src="img2/.trashed-1760532077-Screenshot_2025-09-15-20-40-09-24_a23b203fd3aafc6dcb84e438dda678b6.jpg" alt="World leaders at climate summit conference table with flags and microphones" />
+        <div class="content">
+          <div class="meta">Breaking News • 2 hours ago</div>
+          <h2>Love Guitar</h2>
+          <p>A collection of images related to guitar playing.</p>
+        </div>
+      </article>
+
+      <article>
+        <img src="img2/.trashed-1760532088-Screenshot_2025-09-15-20-40-01-17_a23b203fd3aafc6dcb84e438dda678b6.jpg" alt="Medical researcher analyzing AI-generated diagnostic results on computer screen in laboratory" />
+        <div class="content">
+          <div class="meta">Breaking News • 3 hours ago</div>
+          <h2>AROG Sports</h2>
+          <p>An announcement and bracket for the "ONE ILOCOS SUR INTER TOWN BASKETTBALL TOURNAMENT 2025".</p>
+        </div>
+      </article>
+
+      <article>
+        <img src="img2/.trashed-1760532106-Screenshot_2025-09-15-20-39-38-90_a23b203fd3aafc6dcb84e438dda678b6.jpg" alt="Medical researcher analyzing AI-generated diagnostic results on computer screen in laboratory" />
+        <div class="content">
+          <div class="meta">BREAKING NEWS • 4 hours ago</div>
+          <h2>GCASH</h2>
+          <p>Scheduled maintenance advisory.</p>
+        </div>
+      </article>
+
+      <article>
+        <img src="img2/.trashed-1760532121-Screenshot_2025-09-15-20-39-31-81_a23b203fd3aafc6dcb84e438dda678b6.jpg" alt="Celebrating athletes on soccer field with cheering crowd in background during championship game" />
+        <div class="content">
+          <div class="meta">BREAKING NEWS • 5 hours ago</div>
+          <h2>NORTHERN COLLEGIAN</h2>
+          <p>Announcement of the schedule of midterm examination for the first semester.</p>
+        </div>
+      </article>
+    </section>
+
+    <aside>
+
+      </div>
+        </div>
+        <div class="friend" tabindex="0">
+          <img src="img/IMG20250214135619.jpg" alt="Friend 1 photo" />
+          <div class="friend-info">
+            <div class="friend-name">Rjay Acosta</div>
+            <div class="friend-username">@Acostaluisrjay</div>
+          </div>
+        </div>
+        <div class="friend" tabindex="0">
+          <img src="img/IMG20250317150537.jpg" alt="Friend 2 photo" />
+          <div class="friend-info">
+            <div class="friend-name">Rjay and Lariane</div>
+            <div class="friend-username">@R-iane_lovers</div>
+          </div>
+        </div>
+        <div class="friend" tabindex="0">
+          <img src="img/IMG20250321123708.jpg" alt="Friend 3 photo" />
+          <div class="friend-info">
+            <div class="friend-name">Lariane Arquero</div>
+            <div class="friend-username">@Arquerolariane
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="friend" tabindex="0">
+          <img src="img/IMG20250404085107.jpg" alt="Friend 4 photo" />
+          <div class="friend-info">
+            <div class="friend-name">Johnrel Cordova</div>
+            <div class="friend-username">@Cordovajohnrelpalku
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="friend" tabindex="0">
+          <img src="img/IMG20250421123956.jpg" alt="Friend 5 photo" />
+          <div class="friend-info">
+            <div class="friend-name">Lariane Arquero</div>
+            <div class="friend-username">@Arquerolariane
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <h3>Trending Stories</h3>
+      <ul>
+        <li>Market Reaches All-Time High</li>
+        <li>Medical Discovery Breakthrough</li>
+        <li>Film Festival Winners Announced</li>
+      </ul>
+
+      <h3>Stay Updated</h3>
+      <p>Get the latest news delivered to your inbox.</p>
+      <input type="email" placeholder="Your email" />
+      <button>Subscribe</button>
+
+      <h3>Categories</h3>
+      <ul>
+        <li>Personal Updates</li>
+        <li>News and Information</li>
+        <li>Sports</li>
+        <li>Entertainment</li>
+        <li>Health</li>
+        <li>Promotional/Business</li>
+        <li>Community Engagement</li>
+        <li>Educational</li>
+        <li>Inspirational/Motivational</li>
+      </ul>
+    </aside>
+  </main>
+
+
+
+  <footer>
+    © 2025 NewsFeed. All rights reserved. | Jr Ramirez
+  </footer>
+</body>
+</html>
